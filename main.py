@@ -1,6 +1,8 @@
-import os
-import sqlite3
+from BancoDados import criar_banco
+from tela import tela_pontos
 import customtkinter as ctk
+
+
 
 import tkinter as tk
 
@@ -112,6 +114,15 @@ def main():
     root.geometry("800x600")
     root.mainloop()
     tela_pontos()
+
+
+def main():
+
+    criar_banco()
+
+    tela_pontos()
+
+
 
 if __name__ == "__main__":
     main()
