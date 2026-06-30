@@ -118,7 +118,9 @@ def tela_pontos():
         text_color="green"
     )
 
-    salario_label.pack()   
+    salario_label.pack() 
+    
+    
     def atualizar_total():
         total = calcular_total()
         salario = total * 10
@@ -130,6 +132,8 @@ def tela_pontos():
         salario_label.configure(
             text=f"Salário a Pagar: R$ {salario:.2f}"
         )
+
+        return 
 
 
     def carregar():
