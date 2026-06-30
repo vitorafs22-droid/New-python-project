@@ -1,0 +1,7 @@
+CREATE TABLE ponto(
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    funcionario TEXT NOT NULL,
+    data TEXT NOT NULL,
+    horas REAL NOT NULL
+);
+
