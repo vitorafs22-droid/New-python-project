@@ -4,7 +4,7 @@ import customtkinter as ctk
 
 import tkinter as tk
 
-from bancodedados import (
+from BancoDados import (
     criar_banco,
     pegar_todos_pontos,
     excluir_ponto
@@ -110,8 +110,8 @@ def main():
     root = ctk.CTk()
     root.title("Share Products")
     root.geometry("800x600")
-    main_window()
     root.mainloop()
+    tela_pontos()
 
 if __name__ == "__main__":
     main()
